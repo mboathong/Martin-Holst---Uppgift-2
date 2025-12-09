@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Test</h1>
+  </body>
+
+  <!-- This is part of Assignment 2a
+Put the java <script> tag below the <body> tag.
+Make a comment to signify that this is part 2a of the assignment.
+-->
+  <script>
+    /*
+      Make a loop that puts “O” on odd indexes on the webpage and “X” on even indexes (hint: use division / or mod % for alternating odd/even).
+      When the loop reaches its 10th loop, stop the looping.
+      */
+
+    for (let a = 1; a <= 10; a++) {
+      //On the 5th loop replace the “O” with “Q”
+      if (a >= 5 && a % 2 === 1) {
+        console.log("Q");
+        document.writeln("Q");
+      } else if (a % 2 === 1) {
+        console.log("O");
+        document.write("O");
+      } else {
+        console.log("X");
+        document.write("X");
+      }
+    }
+
+    /*
+    Assignment 2b - ODDER LOOPS
+    Create another loop on the same index.html document , seperate these parts with comments.
+    The comment signifies part 2 of the assignment.
+    Make a loop that puts “O” on the website with different amounts of spaces in between the next “O” (min 1 space & max 5 spaces).
+    After 20 loops stop the loop (hint: use the random method).
+    */
+
+    for (let b = 0; b < 20; b++) {
+      let mellanRum = Math.floor(Math.random() * 5) + 1;
+      let avstand = "&nbsp;".repeat(mellanRum);
+      document.body.innerHTML += "O" + avstand;
+    }
+
+    /*
+    Assignment 2c - LOOPDI-LOOP
+    Declare an array just like this one: let cityNames = ["kiruna", "uppsala", "malmo", "gothenburg", "stockholm"];
+    */
+
+    let cityNames = ["kiruna", "uppsala", "malmo", "gothenburg", "stockholm"];
+
+    //Display every letter as a single character individually in the console log.
+    for (let c = 0; c < cityNames.length; c++) {
+      let singleLetterCityNames = cityNames[c];
+
+      for (let d = 0; d < singleLetterCityNames.length; d++) {
+        if (d === 0) {
+          console.log(singleLetterCityNames[d].toUpperCase()); //Turn every first letter of each name into a uppercase letter
+        } else {
+          console.log(singleLetterCityNames[d]);
+        }
+      }
+    }
+  </script>
+</html>
